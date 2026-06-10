@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Space Mission Monitor",
+    "slug": "space-mission-monitor",
+    "version": "1.0.0",
+    "scheme": "spacemission",
+    "platforms": ["ios", "android"],
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.spacemission.monitor"
+    },
+    "ios": {
+      "bundleIdentifier": "com.spacemission.monitor"
+    }
+  }
+}
