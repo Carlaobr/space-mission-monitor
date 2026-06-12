@@ -1,10 +1,10 @@
-# 🛸 Space Mission Monitor
+#  Space Mission Monitor
 
 App mobile de monitoramento de missões espaciais desenvolvido em React Native + Expo para a disciplina de Cross-Platform Application Development — FIAP.
 
 ---
 
-## 👥 Integrantes
+##  Integrantes
 
 | Nome | RM |
 |------|-----|
@@ -14,7 +14,7 @@ App mobile de monitoramento de missões espaciais desenvolvido em React Native +
 
 ---
 
-## 📱 Funcionalidades
+##  Funcionalidades
 
 - **Dashboard** — Visão geral com energia, combustível, comunicação e estabilidade orbital com barras de progresso em tempo real
 - **Sensores** — Monitoramento detalhado de temperatura, pressão atmosférica, oxigênio, radiação, nível de energia e combustível com indicadores NORMAL/CRÍTICO
